@@ -18,7 +18,7 @@
         "runtime": {
           "lib/net5.0/Microsoft.Office.Interop.Excel.dll": {
             "assemblyVersion": "16.0.0.0",
-            "fileVersion": "16.0.18925.20022"
+            "fileVersion": "0.0.0.0"
           }
         }
       }
