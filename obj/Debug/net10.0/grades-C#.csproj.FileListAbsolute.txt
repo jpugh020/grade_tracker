@@ -3,7 +3,6 @@ C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/bin/Debug/net10.0/grades-C#.de
 C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/bin/Debug/net10.0/grades-C#.runtimeconfig.json
 C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/bin/Debug/net10.0/grades-C#.dll
 C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/bin/Debug/net10.0/grades-C#.pdb
-C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/bin/Debug/net10.0/Microsoft.Office.Interop.Excel.dll
 C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/obj/Debug/net10.0/grades-C#.csproj.AssemblyReference.cache
 C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/obj/Debug/net10.0/grades-C#.GeneratedMSBuildEditorConfig.editorconfig
 C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/obj/Debug/net10.0/grades-C#.AssemblyInfoInputs.cache
@@ -33,3 +32,28 @@ C:/Users/JacobPugh/Scripts/MAC programs/grades-C#/obj/Debug/net10.0/ref/grades-C
 /home/jake/Coding/CSharp/grade_tracker/obj/Debug/net10.0/grades-C#.pdb
 /home/jake/Coding/CSharp/grade_tracker/obj/Debug/net10.0/grades-C#.genruntimeconfig.cache
 /home/jake/Coding/CSharp/grade_tracker/obj/Debug/net10.0/ref/grades-C#.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\grades-C#.exe
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\grades-C#.deps.json
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\grades-C#.runtimeconfig.json
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\grades-C#.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\grades-C#.pdb
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\ClosedXML.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\ClosedXML.Parser.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\DocumentFormat.OpenXml.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\ExcelNumberFormat.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\RBush.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\SixLabors.Fonts.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\bin\Debug\net10.0\System.IO.Packaging.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.csproj.AssemblyReference.cache
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.AssemblyInfoInputs.cache
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.AssemblyInfo.cs
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.csproj.CoreCompileInputs.cache
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.sourcelink.json
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.csproj.Up2Date
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\refint\grades-C#.dll
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.pdb
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\grades-C#.genruntimeconfig.cache
+C:\Users\JacobPugh\Scripts\MAC programs\grades-C#\obj\Debug\net10.0\ref\grades-C#.dll
