@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("grades-C#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dbeca738980c4bfb58f530865c112aea82d78a99")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db2af9eb247f63ee990cc3e3a2074c32c541a76c")]
 [assembly: System.Reflection.AssemblyProductAttribute("grades-C#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("grades-C#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,3 +1,6 @@
 *.csv
 *.xlsb.xlsx
 *.xlsx
+bin/
+obj/
+*.exe

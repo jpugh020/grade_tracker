@@ -3,7 +3,7 @@ using System.Text.RegularExpressions;
 
 static string[] LoadGradebookUpdate()
 {
-    return System.IO.File.ReadAllLines("./class-gradebook.csv"); 
+    return System.IO.File.ReadAllLines("./class-gradebook.csv");
 }
 
 static string[] LoadBenchmarkUpdate()
@@ -37,7 +37,7 @@ using (var workbook = new XLWorkbook(excelPath))
                 if (cleanText == "")
                 {
                     benchmark.Cell(i+1, j).Value = "Not Completed";
-                    benchmark.Cell(i+1, j).Style.Fill.BackgroundColor = XLColor.Yellow;                        
+                    benchmark.Cell(i+1, j).Style.Fill.BackgroundColor = XLColor.Yellow;
                 }
                 else if (int.TryParse(cleanText, out int score))
                 {
@@ -52,43 +52,43 @@ using (var workbook = new XLWorkbook(excelPath))
                     }
                 }
             }
-            
+
         }
     }
 
-    // 1. Bring back your custom row tracker to prevent blank rows in Excel
-int excelRow = 1; 
+    // prevent blank rows
+int excelRow = 1;
 
-// 2. We will use this to remember how many columns the headers have
-int expectedCols = 0; 
+//  use this to remember how many columns the headers have
+int expectedCols = 0;
 
 for (int k = 0; k < masteryUpdate.Length; k++)
 {
-    // THE GHOST STUDENT FIX: Skip the Canvas "Points Possible" row entirely!
-    if (masteryUpdate[k].Contains("possible_")) 
+
+    if (masteryUpdate[k].Contains("possible_"))
     {
-        continue; 
+        continue;
     }
 
     var masteryCol = Regex.Split(masteryUpdate[k], ",(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)");
-    
-    // THE SPILLOVER FIX: Lock in the expected column count from the header row
+
+
     if (k == 0)
     {
         expectedCols = masteryCol.Length;
     }
 
-    // Force the loop to stop at the edge of your headers, ignoring extra commas at the end
+    // Force the loop to stop at the edge of  headers, ignoring extra commas at the end
     int loopLimit = Math.Min(masteryCol.Length, expectedCols);
 
     for (int l = 0; l < loopLimit; l++)
     {
-        // Clean the text for all rows
+
         string cleanText = masteryCol[l].Trim().Replace("\"", "");
 
         if (k == 0)
         {
-            // Note: We are using excelRow now instead of k+1!
+            // Note: using excelRow now instead of k+1!
             mastery.Cell(excelRow, l + 1).Value = cleanText;
             mastery.Cell(excelRow, l + 1).Style.Border.BottomBorder = XLBorderStyleValues.Thick;
         }
@@ -99,7 +99,7 @@ for (int k = 0; k < masteryUpdate.Length; k++)
             if (scoreText == "")
             {
                 mastery.Cell(excelRow, l + 1).Value = "Not Completed";
-                mastery.Cell(excelRow, l + 1).Style.Fill.BackgroundColor = XLColor.Yellow;                        
+                mastery.Cell(excelRow, l + 1).Style.Fill.BackgroundColor = XLColor.Yellow;
             }
             else if (int.TryParse(scoreText, out int score))
             {
@@ -107,16 +107,16 @@ for (int k = 0; k < masteryUpdate.Length; k++)
                 {
                     mastery.Cell(excelRow, l + 1).Value = "Yes";
                     mastery.Cell(excelRow, l + 1).Style.Fill.BackgroundColor = XLColor.LightGreen;
-                } 
+                }
                 else
                 {
                     mastery.Cell(excelRow, l + 1).Value = "No";
                     mastery.Cell(excelRow, l + 1).Style.Fill.BackgroundColor = XLColor.LightPink;
                 }
             }
-            else 
+            else
             {
-                // Writes the Student Names in Column A
+                // Writes Student Names in Column A
                 mastery.Cell(excelRow, l + 1).Value = cleanText;
             }
         }
@@ -138,11 +138,11 @@ for (int k = 0; k < masteryUpdate.Length; k++)
                 cell.Style.Font.Bold = false;
             }
         }
-    
-    // Advance the Excel row tracker ONLY after we finish a valid CSV row
-    excelRow++; 
+
+    // Advance the Excel row tracker ONLY after finishing a valid CSV row
+    excelRow++;
 }
-    
+
 
     workbook.Save();
 
