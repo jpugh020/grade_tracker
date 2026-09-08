@@ -9,4 +9,3 @@ While teaching a CompTIA certification class, I ran into the issue of tracking m
 - Conditional Formatting: While not in the sense of what excel currently offers, this program will conditionally format the cells that it touches to allow for easier visual processing by people. If a student is passing or "mastering" a topic or test, the cells turn green and say "Yes". If they are failing or below mastery, the cell will be red and say "No". If they have yet to begin or complete the assignment, the cell will be yellow and say "Not Completed" 
 
 
-# Csharp-Grade-Tracker
